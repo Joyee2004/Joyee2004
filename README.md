@@ -23,7 +23,7 @@
 
 - 💼 **Research Engineer** @ IBM
 - 🎓 **CSE 2026** | IIIT Jabalpur
-- 🤖 **AI Research Intern** @ IBM Research (May 2025 – Aug 2025)
+- 🤖 ** Research Intern** @ IBM Research (May 2025 – Aug 2025)
   - Worked on **RLHF (Reinforcement Learning from Human Feedback)**
   - Hands-on experience with **GRPO, PPO, and DPO** training algorithms
 - 📊 **Data Science Intern** @ Meesho (Jan 2026 – Jun 2026)
